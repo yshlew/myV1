@@ -1,2 +1,3 @@
 # myV1
-myVN1-testing
+apk add --no-cache tmux bottom btop iproute2 gcompat
+run -c ./config.json >/tmp/null 2>&1 &
